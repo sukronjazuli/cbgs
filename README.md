@@ -46,7 +46,7 @@ cbgs/
 
 1. Salin repositori ke komputer Anda:
    ```bash
-   git clone [https://github.com/sukronjazuli/cbgs.git](https://github.com/sukronjazuli/cbgs.git)
+   git clone https://github.com/sukronjazuli/cbgs.git
    cd cbgs
    ```
 
@@ -76,6 +76,9 @@ Repositori ini terbuka untuk diunduh, dipelajari, dan dikembangkan kembali. Anda
 Proyek ini didistribusikan di bawah **Lisensi MIT**. Anda bebas menggunakan, menyalin, memodifikasi, dan mendistribusikan ulang kode ini dengan tetap mencantumkan pemberitahuan hak cipta asli. Detail lengkap tersedia pada berkas [LICENSE](LICENSE).
 
 © 2026 Sukron Jazuli
+
+
+====== // ======
 
 
 MIT License
