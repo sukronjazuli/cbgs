@@ -77,9 +77,8 @@ Proyek ini didistribusikan di bawah **Lisensi MIT**. Anda bebas menggunakan, men
 
 © 2026 Sukron Jazuli
 
-
-====== // ======
-
+.
+.
 
 MIT License
 
