@@ -26,6 +26,8 @@ Proyek ini berfokus pada ketepatan informasi di bidang kesehatan dan rekam medis
 
 <img src="https://github.com/user-attachments/assets/1eba1909-230c-403a-bdb5-067f2c842906" width="100%" alt="Tampilan utama Analisis Klaim INA-CBG Edisi 2">
 
+- Akses Aplikasi: [Klik Sini](https://inacbg.streamlit.app)
+
 ---
 
 ## Struktur Repositori
